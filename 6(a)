@@ -1,0 +1,6 @@
+def write_error_message():
+    text = "Error objects are thrown when runtime errors occur. The Error object can also be used as a base object for user-defined exceptions."
+    with open("log.txt", "w") as file:
+        file.write(text)
+
+write_error_message()
