@@ -1,0 +1,15 @@
+def write_employee_report(employees):
+    with open("employee_report.txt", "w") as file:
+        file.write("Employee Report\n")
+        file.write("-----------------\n")
+        for emp in employees:
+            file.write(f"Name: {emp['name']}, Department: {emp['department']}\n")
+
+employees = [
+    {'name': 'Alice', 'department': 'HR'},
+    {'name': 'Bob', 'department': 'IT'},
+    {'name': 'Charlie', 'department': 'Finance'}
+]
+
+write_employee_report(employees)
+print("Employee report written to employee_report.txt")
